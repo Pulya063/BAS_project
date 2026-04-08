@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/bas_retail_automation_service.egg-info/PKG-INFO
+src/bas_retail_automation_service.egg-info/SOURCES.txt
+src/bas_retail_automation_service.egg-info/dependency_links.txt
+src/bas_retail_automation_service.egg-info/requires.txt
+src/bas_retail_automation_service.egg-info/top_level.txt

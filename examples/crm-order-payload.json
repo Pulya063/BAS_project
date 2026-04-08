@@ -1,0 +1,40 @@
+{
+  "messageId": "crm-msg-20260408-0001",
+  "externalOrderId": "ORDER-100245",
+  "version": 3,
+  "createdAt": "2026-04-08T09:15:00+02:00",
+  "channel": "web",
+  "status": "confirmed",
+  "warehouseCode": "WH-01",
+  "customer": {
+    "externalId": "CUST-00991",
+    "fullName": "Ivan Petrenko",
+    "phone": "+380501112233",
+    "email": "ivan.petrenko@example.com"
+  },
+  "items": [
+    {
+      "sku": "SKU-1001",
+      "qty": 2,
+      "price": 499.0,
+      "discount": 25.0
+    },
+    {
+      "sku": "SKU-2044",
+      "qty": 1,
+      "price": 1199.0,
+      "discount": 0.0
+    }
+  ],
+  "payments": [
+    {
+      "type": "card",
+      "amount": 1000.0
+    },
+    {
+      "type": "cash",
+      "amount": 1172.0
+    }
+  ],
+  "comment": "Customer asked to call before shipment"
+}

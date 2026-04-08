@@ -1,0 +1,52 @@
+[project]
+name = "bas-retail-automation-service"
+version = "0.1.0"
+description = "Integration and automation backend for BAS Retail, CRM sync, sales and warehouse workflows."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "sqlalchemy>=2.0.36",
+    "alembic>=1.13.3",
+    "psycopg[binary]>=3.2.3",
+    "pydantic-settings>=2.6.1",
+    "httpx>=0.28.0",
+    "orjson>=3.10.11",
+    "email-validator>=2.2.0",
+    "tenacity>=9.0.0",
+    "structlog>=24.4.0",
+    "sentry-sdk[fastapi]>=2.18.0",
+    "prometheus-client>=0.21.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.3",
+    "pytest-asyncio>=0.24.0",
+    "pytest-cov>=6.0.0",
+    "mypy>=1.13.0",
+    "ruff>=0.7.3",
+    "pre-commit>=4.0.1",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.mypy]
+python_version = "3.12"
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+strict_optional = true
+ignore_missing_imports = true
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
